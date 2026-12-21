@@ -23,11 +23,7 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: '21'
-
-      - name: 4. Setup Android SDK
-        uses: android-actions/setup-android@v3
-
-      - name: 5. Prepare Web Folder (www/index.html)
+ - name: 5. Prepare Web Folder (www/index.html)
         run: |
           mkdir -p www
           if [ -f "if_tracker.html" ]; then
